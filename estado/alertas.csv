@@ -2421,3 +2421,4 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-28T22:22+00:00,KXHIGHTSAN-26NOV29-B71.5,KXHIGHTSAN-26NOV29,San Diego International Airport,max,2026-11-29,71° to 72°,NO,0.56,0.2324,0.1876,,
 2026-11-28T22:22+00:00,KXHIGHTNOLA-26NOV29-B75.5,KXHIGHTNOLA-26NOV29,"New Orleans, New Orleans International Airport",max,2026-11-29,75° to 76°,NO,0.61,0.1825,0.1875,,
 2026-11-28T22:22+00:00,KXLOWTCHI-26NOV29-B31.5,KXLOWTCHI-26NOV29,"Chicago, Chicago Midway Airport",min,2026-11-29,31° to 32°,YES,0.11,0.3064,0.1864,,
+2026-11-28T23:10+00:00,KXHIGHCHI-26NOV29-B44.5,KXHIGHCHI-26NOV29,"Chicago, Chicago Midway Airport",max,2026-11-29,44° to 45°,YES,0.11,0.2949,0.1749,,
