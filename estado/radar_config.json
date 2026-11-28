@@ -1780,9 +1780,13 @@
     "KXHIGHTTTN-26NOV29-B53.5|YES": [
       0.18271945977290144,
       "2026-11-29"
+    ],
+    "KXLOWTDC-26NOV29-T37|NO": [
+      0.19063601505116798,
+      "2026-11-29"
     ]
   },
-  "last_scan_ts": 1795899216.4170303,
+  "last_scan_ts": 1795901680.6359775,
   "model_version": 6,
   "trading": {
     "activo": false,
