@@ -2451,3 +2451,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-29T09:39+00:00,KXHIGHTLV-26NOV29-T64,KXHIGHTLV-26NOV29,Harry Reid International Airport,max,2026-11-29,63° or below,NO,0.53,0.2323,0.2177,,
 2026-11-29T09:39+00:00,KXHIGHTMIN-26NOV29-T41,KXHIGHTMIN-26NOV29,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-11-29,42° or above,YES,0.08,0.2827,0.1927,,
 2026-11-29T09:39+00:00,KXHIGHTSDF-26NOV29-T55,KXHIGHTSDF-26NOV29,Louisville Muhammad Ali International Airport,max,2026-11-29,54° or below,NO,0.69,0.1137,0.1763,,
+2026-11-29T10:37+00:00,KXLOWTDC-26NOV29-T37,KXLOWTDC-26NOV29,"Washington/Reagan National Airport, DC",min,2026-11-29,38° or above,YES,0.74,0.9799,0.2199,,
+2026-11-29T10:37+00:00,KXHIGHTSAN-26NOV29-B73.5,KXHIGHTSAN-26NOV29,San Diego International Airport,max,2026-11-29,73° to 74°,NO,0.66,0.1349,0.1851,,
+2026-11-29T10:37+00:00,KXHIGHTSFO-26NOV29-B68.5,KXHIGHTSFO-26NOV29,"San Francisco, San Francisco International Airport",max,2026-11-29,68° to 69°,YES,0.06,0.2485,0.1785,,
