@@ -2454,3 +2454,7 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-29T10:37+00:00,KXLOWTDC-26NOV29-T37,KXLOWTDC-26NOV29,"Washington/Reagan National Airport, DC",min,2026-11-29,38° or above,YES,0.74,0.9799,0.2199,,
 2026-11-29T10:37+00:00,KXHIGHTSAN-26NOV29-B73.5,KXHIGHTSAN-26NOV29,San Diego International Airport,max,2026-11-29,73° to 74°,NO,0.66,0.1349,0.1851,,
 2026-11-29T10:37+00:00,KXHIGHTSFO-26NOV29-B68.5,KXHIGHTSFO-26NOV29,"San Francisco, San Francisco International Airport",max,2026-11-29,68° to 69°,YES,0.06,0.2485,0.1785,,
+2026-11-29T11:28+00:00,KXLOWTAUS-26NOV29-B43.5,KXLOWTAUS-26NOV29,Austin-Bergstrom International Airport,min,2026-11-29,43° to 44°,NO,0.69,0.0813,0.2087,,
+2026-11-29T11:28+00:00,KXHIGHLAX-26NOV29-B70.5,KXHIGHLAX-26NOV29,"Los Angeles, Los Angeles International Airport",max,2026-11-29,70° to 71°,NO,0.59,0.1905,0.1995,,
+2026-11-29T11:28+00:00,KXLOWTOKC-26NOV29-T37,KXLOWTOKC-26NOV29,"Oklahoma City, Will Rogers World Airport",min,2026-11-29,38° or above,YES,0.12,0.3122,0.1822,,
+2026-11-29T11:28+00:00,KXHIGHCHI-26NOV29-B50.5,KXHIGHCHI-26NOV29,"Chicago, Chicago Midway Airport",max,2026-11-29,50° to 51°,YES,0.07,0.2575,0.1775,,
