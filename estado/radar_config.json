@@ -1500,9 +1500,13 @@
     "KXHIGHTPHX-26NOV29-T77|YES": [
       0.19672175585305557,
       "2026-11-29"
+    ],
+    "KXHIGHTSFO-26NOV29-B64.5|NO": [
+      0.17420112128045853,
+      "2026-11-29"
     ]
   },
-  "last_scan_ts": 1795938849.0444303,
+  "last_scan_ts": 1795942033.3265402,
   "model_version": 6,
   "trading": {
     "activo": false,
