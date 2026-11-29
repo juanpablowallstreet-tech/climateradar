@@ -2442,3 +2442,4 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-29T04:50+00:00,KXHIGHTDC-26NOV29-B57.5,KXHIGHTDC-26NOV29,"Washington/Reagan National Airport, DC",max,2026-11-29,57° to 58°,YES,0.06,0.2530,0.1830,,
 2026-11-29T04:50+00:00,KXLOWTDEN-26NOV29-B19.5,KXLOWTDEN-26NOV29,"Denver, Denver International Airport",min,2026-11-29,19° to 20°,NO,0.76,0.0429,0.1771,,
 2026-11-29T04:50+00:00,KXLOWTATL-26NOV29-B39.5,KXLOWTATL-26NOV29,"Atlanta, Hartsfield - Jackson Atlanta International Airport",min,2026-11-29,39° to 40°,NO,0.78,0.0288,0.1712,,
+2026-11-29T05:47+00:00,KXHIGHTMIN-26NOV29-B38.5,KXHIGHTMIN-26NOV29,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-11-29,38° to 39°,YES,0.09,0.2906,0.1906,,

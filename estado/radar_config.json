@@ -1480,9 +1480,13 @@
     "KXLOWTATL-26NOV29-B39.5|NO": [
       0.17124204414265412,
       "2026-11-29"
+    ],
+    "KXHIGHTMIN-26NOV29-B38.5|YES": [
+      0.19060794162255765,
+      "2026-11-29"
     ]
   },
-  "last_scan_ts": 1795927802.93565,
+  "last_scan_ts": 1795931270.1908314,
   "model_version": 6,
   "trading": {
     "activo": false,
