@@ -2448,3 +2448,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-29T07:54+00:00,KXLOWTLAX-26NOV29-B54.5,KXLOWTLAX-26NOV29,"Los Angeles, Los Angeles International Airport",min,2026-11-29,54° to 55°,NO,0.64,0.1361,0.2039,,
 2026-11-29T07:54+00:00,KXHIGHTPHX-26NOV29-T77,KXHIGHTPHX-26NOV29,"Phoenix, Phoenix Sky Harbor International Airport",max,2026-11-29,76° or below,YES,0.07,0.2767,0.1967,,
 2026-11-29T08:47+00:00,KXHIGHTSFO-26NOV29-B64.5,KXHIGHTSFO-26NOV29,"San Francisco, San Francisco International Airport",max,2026-11-29,64° to 65°,NO,0.53,0.2758,0.1742,,
+2026-11-29T09:39+00:00,KXHIGHTLV-26NOV29-T64,KXHIGHTLV-26NOV29,Harry Reid International Airport,max,2026-11-29,63° or below,NO,0.53,0.2323,0.2177,,
+2026-11-29T09:39+00:00,KXHIGHTMIN-26NOV29-T41,KXHIGHTMIN-26NOV29,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-11-29,42° or above,YES,0.08,0.2827,0.1927,,
+2026-11-29T09:39+00:00,KXHIGHTSDF-26NOV29-T55,KXHIGHTSDF-26NOV29,Louisville Muhammad Ali International Airport,max,2026-11-29,54° or below,NO,0.69,0.1137,0.1763,,
