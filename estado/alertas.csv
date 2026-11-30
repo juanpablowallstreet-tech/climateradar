@@ -2601,3 +2601,8 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-30T20:22+00:00,KXLOWTNOLA-26DEC01-T46,KXLOWTNOLA-26DEC01,"New Orleans, New Orleans International Airport",min,2026-12-01,47° or above,YES,0.06,0.2504,0.1804,,
 2026-11-30T20:22+00:00,KXHIGHMIA-26DEC01-B82.5,KXHIGHMIA-26DEC01,"Miami, Miami International Airport",max,2026-12-01,82° to 83°,YES,0.12,0.3019,0.1719,,
 2026-11-30T20:22+00:00,KXLOWTSFO-26DEC01-B54.5,KXLOWTSFO-26DEC01,"San Francisco, San Francisco International Airport",min,2026-12-01,54° to 55°,NO,0.61,0.2000,0.1700,,
+2026-11-30T21:16+00:00,KXHIGHTDAL-26DEC01-B70.5,KXHIGHTDAL-26DEC01,Dallas/Fort Worth International Airport,max,2026-12-01,70° to 71°,NO,0.43,0.3338,0.2162,,
+2026-11-30T21:16+00:00,KXHIGHTLV-26DEC01-T65,KXHIGHTLV-26DEC01,Harry Reid International Airport,max,2026-12-01,66° or above,NO,0.42,0.3599,0.2001,,
+2026-11-30T21:16+00:00,KXHIGHTSEA-26NOV30-B55.5,KXHIGHTSEA-26NOV30,"Seattle, Seattle-Tacoma International Airport",max,2026-11-30,55° to 56°,NO,0.66,0.1390,0.1810,,
+2026-11-30T21:16+00:00,KXLOWTATL-26NOV30-B43.5,KXLOWTATL-26NOV30,"Atlanta, Hartsfield - Jackson Atlanta International Airport",min,2026-11-30,43° to 44°,NO,0.54,0.2633,0.1767,,
+2026-11-30T21:16+00:00,KXLOWTATL-26DEC01-T42,KXLOWTATL-26DEC01,"Atlanta, Hartsfield - Jackson Atlanta International Airport",min,2026-12-01,43° or above,YES,0.08,0.2601,0.1701,,
