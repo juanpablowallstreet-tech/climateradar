@@ -2542,3 +2542,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-30T07:38+00:00,KXHIGHTPHX-26NOV30-B76.5,KXHIGHTPHX-26NOV30,"Phoenix, Phoenix Sky Harbor International Airport",max,2026-11-30,76° to 77°,NO,0.40,0.4077,0.1723,,
 2026-11-30T09:15+00:00,KXHIGHTSAN-26NOV30-B72.5,KXHIGHTSAN-26NOV30,San Diego International Airport,max,2026-11-30,72° to 73°,YES,0.20,0.4333,0.2133,,
 2026-11-30T09:15+00:00,KXLOWTLAX-26NOV30-T63,KXLOWTLAX-26NOV30,"Los Angeles, Los Angeles International Airport",min,2026-11-30,64° or above,YES,0.13,0.3495,0.2095,,
+2026-11-30T10:40+00:00,KXLOWTPHIL-26NOV30-T44,KXLOWTPHIL-26NOV30,"Philadelphia, Philadelphia International Airport",min,2026-11-30,45° or above,NO,0.57,0.1802,0.2298,,
+2026-11-30T10:40+00:00,KXLOWTPHX-26NOV30-T53,KXLOWTPHX-26NOV30,"Phoenix, Phoenix Sky Harbor International Airport",min,2026-11-30,54° or above,YES,0.15,0.3498,0.1898,,
+2026-11-30T10:40+00:00,KXLOWTAUS-26NOV30-T31,KXLOWTAUS-26NOV30,Austin-Bergstrom International Airport,min,2026-11-30,30° or below,NO,0.79,0.0092,0.1808,,
