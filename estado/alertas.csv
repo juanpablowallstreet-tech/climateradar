@@ -2575,3 +2575,7 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-30T16:25+00:00,KXHIGHTMIN-26NOV30-B42.5,KXHIGHTMIN-26NOV30,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-11-30,42° to 43°,YES,0.06,0.2510,0.1810,,
 2026-11-30T16:25+00:00,KXLOWTTTN-26NOV30-B40.5,KXLOWTTTN-26NOV30,Trenton-Mercer Airport,min,2026-11-30,40° to 41°,NO,0.62,0.1852,0.1748,,
 2026-11-30T16:25+00:00,KXHIGHTNOLA-26DEC01-B65.5,KXHIGHTNOLA-26DEC01,"New Orleans, New Orleans International Airport",max,2026-12-01,65° to 66°,NO,0.64,0.1684,0.1716,,
+2026-11-30T17:29+00:00,KXLOWTPHX-26DEC01-T57,KXLOWTPHX-26DEC01,"Phoenix, Phoenix Sky Harbor International Airport",min,2026-12-01,58° or above,NO,0.55,0.2002,0.2298,,
+2026-11-30T17:29+00:00,KXHIGHTSFO-26DEC01-B62.5,KXHIGHTSFO-26DEC01,"San Francisco, San Francisco International Airport",max,2026-12-01,62° to 63°,NO,0.50,0.2652,0.2148,,
+2026-11-30T17:29+00:00,KXHIGHCHI-26DEC01-B46.5,KXHIGHCHI-26DEC01,"Chicago, Chicago Midway Airport",max,2026-12-01,46° to 47°,NO,0.56,0.2125,0.2075,,
+2026-11-30T17:29+00:00,KXHIGHAUS-26DEC01-B75.5,KXHIGHAUS-26DEC01,Austin-Bergstrom International Airport,max,2026-12-01,75° to 76°,NO,0.62,0.1758,0.1842,,
