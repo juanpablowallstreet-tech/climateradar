@@ -1460,9 +1460,13 @@
     "KXLOWTBOS-26NOV30-B42.5|NO": [
       0.1760463195596871,
       "2026-11-30"
+    ],
+    "KXLOWTSATX-26NOV29-B43.5|NO": [
+      0.19999999997647758,
+      "2026-11-29"
     ]
   },
-  "last_scan_ts": 1796010611.8873975,
+  "last_scan_ts": 1796014655.747054,
   "model_version": 6,
   "trading": {
     "activo": false,
