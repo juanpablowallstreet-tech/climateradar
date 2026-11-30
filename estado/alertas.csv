@@ -2536,3 +2536,4 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-30T03:50+00:00,KXLOWTOKC-26NOV30-B29.5,KXLOWTOKC-26NOV30,"Oklahoma City, Will Rogers World Airport",min,2026-11-30,29° to 30°,NO,0.79,0.0132,0.1768,,
 2026-11-30T03:50+00:00,KXLOWTBOS-26NOV30-B42.5,KXLOWTBOS-26NOV30,"Boston, Logan International Airport",min,2026-11-30,42° to 43°,NO,0.61,0.1940,0.1760,,
 2026-11-30T04:57+00:00,KXLOWTSATX-26NOV29-B43.5,KXLOWTSATX-26NOV29,"San Antonio, San Antonio International Airport",min,2026-11-29,43° to 44°,NO,0.78,0.0000,0.2000,,
+2026-11-30T06:04+00:00,KXHIGHTEWR-26NOV30-B59.5,KXHIGHTEWR-26NOV30,"Newark, Newark International Airport",max,2026-11-30,59° to 60°,NO,0.61,0.1730,0.1970,,
