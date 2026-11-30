@@ -2532,3 +2532,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-11-30T01:41+00:00,KXHIGHDEN-26NOV30-B57.5,KXHIGHDEN-26NOV30,"Denver, Denver International Airport",max,2026-11-30,57° to 58°,YES,0.12,0.3018,0.1718,,
 2026-11-30T02:47+00:00,KXHIGHPHIL-26NOV30-B60.5,KXHIGHPHIL-26NOV30,"Philadelphia, Philadelphia International Airport",max,2026-11-30,60° to 61°,NO,0.48,0.2925,0.2075,,
 2026-11-30T02:47+00:00,KXLOWTDEN-26NOV30-B30.5,KXLOWTDEN-26NOV30,"Denver, Denver International Airport",min,2026-11-30,30° to 31°,NO,0.65,0.1349,0.1951,,
+2026-11-30T03:50+00:00,KXHIGHTSDF-26NOV30-B48.5,KXHIGHTSDF-26NOV30,Louisville Muhammad Ali International Airport,max,2026-11-30,48° to 49°,NO,0.50,0.2918,0.1882,,
+2026-11-30T03:50+00:00,KXLOWTOKC-26NOV30-B29.5,KXLOWTOKC-26NOV30,"Oklahoma City, Will Rogers World Airport",min,2026-11-30,29° to 30°,NO,0.79,0.0132,0.1768,,
+2026-11-30T03:50+00:00,KXLOWTBOS-26NOV30-B42.5,KXLOWTBOS-26NOV30,"Boston, Logan International Airport",min,2026-11-30,42° to 43°,NO,0.61,0.1940,0.1760,,
