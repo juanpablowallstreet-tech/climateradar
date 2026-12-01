@@ -2640,3 +2640,5 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-01T09:20+00:00,KXHIGHTSEA-26DEC01-B52.5,KXHIGHTSEA-26DEC01,"Seattle, Seattle-Tacoma International Airport",max,2026-12-01,52° to 53°,YES,0.17,0.3899,0.2099,,
 2026-12-01T09:20+00:00,KXHIGHNY-26DEC01-B50.5,KXHIGHNY-26DEC01,"New York City, Central Park",max,2026-12-01,50° to 51°,YES,0.28,0.4816,0.1816,,
 2026-12-01T09:20+00:00,KXHIGHTATL-26DEC01-T63,KXHIGHTATL-26DEC01,"Atlanta, Hartsfield - Jackson Atlanta International Airport",max,2026-12-01,64° or above,YES,0.12,0.3052,0.1752,,
+2026-12-01T11:36+00:00,KXHIGHTDAL-26DEC01-B68.5,KXHIGHTDAL-26DEC01,Dallas/Fort Worth International Airport,max,2026-12-01,68° to 69°,YES,0.09,0.2971,0.1971,,
+2026-12-01T11:36+00:00,KXHIGHTBOS-26DEC01-B45.5,KXHIGHTBOS-26DEC01,"Boston, Logan International Airport",max,2026-12-01,45° to 46°,NO,0.32,0.4683,0.1917,,
