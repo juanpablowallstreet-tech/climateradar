@@ -2682,3 +2682,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-01T21:25+00:00,KXLOWTNOLA-26DEC02-T47,KXLOWTNOLA-26DEC02,"New Orleans, New Orleans International Airport",min,2026-12-02,48° or above,YES,0.06,0.2665,0.1965,,
 2026-12-01T21:25+00:00,KXLOWTNYC-26DEC02-B37.5,KXLOWTNYC-26DEC02,"New York City, Central Park",min,2026-12-02,37° to 38°,NO,0.61,0.1748,0.1952,,
 2026-12-01T21:25+00:00,KXHIGHTMIN-26DEC02-B54.5,KXHIGHTMIN-26DEC02,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-12-02,54° to 55°,NO,0.59,0.2175,0.1725,,
+2026-12-01T23:07+00:00,KXLOWTBOS-26DEC02-B31.5,KXLOWTBOS-26DEC02,"Boston, Logan International Airport",min,2026-12-02,31° to 32°,YES,0.14,0.3547,0.2047,,
+2026-12-01T23:07+00:00,KXHIGHTATL-26DEC02-B63.5,KXHIGHTATL-26DEC02,"Atlanta, Hartsfield - Jackson Atlanta International Airport",max,2026-12-02,63° to 64°,NO,0.45,0.3271,0.2029,,
+2026-12-01T23:07+00:00,KXHIGHTLV-26DEC02-B60.5,KXHIGHTLV-26DEC02,Harry Reid International Airport,max,2026-12-02,60° to 61°,NO,0.63,0.1719,0.1781,,
