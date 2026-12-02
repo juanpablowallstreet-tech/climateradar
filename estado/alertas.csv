@@ -2714,3 +2714,7 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-02T07:25+00:00,KXHIGHDEN-26DEC02-B54.5,KXHIGHDEN-26DEC02,"Denver, Denver International Airport",max,2026-12-02,54° to 55°,NO,0.66,0.1184,0.2016,,
 2026-12-02T07:25+00:00,KXLOWTSFO-26DEC02-B53.5,KXLOWTSFO-26DEC02,"San Francisco, San Francisco International Airport",min,2026-12-02,53° to 54°,NO,0.53,0.2512,0.1988,,
 2026-12-02T07:25+00:00,KXLOWTLAX-26DEC02-B53.5,KXLOWTLAX-26DEC02,"Los Angeles, Los Angeles International Airport",min,2026-12-02,53° to 54°,NO,0.64,0.1584,0.1816,,
+2026-12-02T10:01+00:00,KXHIGHTEWR-26DEC02-B51.5,KXHIGHTEWR-26DEC02,"Newark, Newark International Airport",max,2026-12-02,51° to 52°,NO,0.58,0.1787,0.2213,,
+2026-12-02T10:01+00:00,KXHIGHTHOU-26DEC02-T75,KXHIGHTHOU-26DEC02,"Houston, Houston Hobby Airport",max,2026-12-02,74° or below,YES,0.12,0.3498,0.2198,,
+2026-12-02T10:01+00:00,KXHIGHTSDF-26DEC02-B59.5,KXHIGHTSDF-26DEC02,Louisville Muhammad Ali International Airport,max,2026-12-02,59° to 60°,YES,0.07,0.2863,0.2063,,
+2026-12-02T10:01+00:00,KXHIGHLAX-26DEC02-T67,KXHIGHLAX-26DEC02,"Los Angeles, Los Angeles International Airport",max,2026-12-02,66° or below,YES,0.07,0.2595,0.1795,,
