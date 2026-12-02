@@ -2718,3 +2718,4 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-02T10:01+00:00,KXHIGHTHOU-26DEC02-T75,KXHIGHTHOU-26DEC02,"Houston, Houston Hobby Airport",max,2026-12-02,74° or below,YES,0.12,0.3498,0.2198,,
 2026-12-02T10:01+00:00,KXHIGHTSDF-26DEC02-B59.5,KXHIGHTSDF-26DEC02,Louisville Muhammad Ali International Airport,max,2026-12-02,59° to 60°,YES,0.07,0.2863,0.2063,,
 2026-12-02T10:01+00:00,KXHIGHLAX-26DEC02-T67,KXHIGHLAX-26DEC02,"Los Angeles, Los Angeles International Airport",max,2026-12-02,66° or below,YES,0.07,0.2595,0.1795,,
+2026-12-02T12:12+00:00,KXHIGHTNOLA-26DEC02-B67.5,KXHIGHTNOLA-26DEC02,"New Orleans, New Orleans International Airport",max,2026-12-02,67° to 68°,NO,0.54,0.2107,0.2293,,

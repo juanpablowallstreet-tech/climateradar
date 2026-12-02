@@ -1404,9 +1404,13 @@
     "KXHIGHLAX-26DEC02-T67|YES": [
       0.1794646208281862,
       "2026-12-02"
+    ],
+    "KXHIGHTNOLA-26DEC02-B67.5|NO": [
+      0.22929618422404088,
+      "2026-12-02"
     ]
   },
-  "last_scan_ts": 1796205685.8777251,
+  "last_scan_ts": 1796213580.7907422,
   "model_version": 6,
   "trading": {
     "activo": false,
