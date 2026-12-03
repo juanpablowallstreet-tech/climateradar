@@ -2782,3 +2782,5 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-03T07:41+00:00,KXHIGHTHOU-26DEC03-B80.5,KXHIGHTHOU-26DEC03,"Houston, Houston Hobby Airport",max,2026-12-03,80° to 81°,NO,0.58,0.2106,0.1894,,
 2026-12-03T07:41+00:00,KXHIGHCHI-26DEC03-B61.5,KXHIGHCHI-26DEC03,"Chicago, Chicago Midway Airport",max,2026-12-03,61° to 62°,YES,0.07,0.2659,0.1859,,
 2026-12-03T07:41+00:00,KXHIGHTSDF-26DEC03-B61.5,KXHIGHTSDF-26DEC03,Louisville Muhammad Ali International Airport,max,2026-12-03,61° to 62°,YES,0.13,0.3152,0.1752,,
+2026-12-03T10:22+00:00,KXHIGHTTTN-26DEC03-B54.5,KXHIGHTTTN-26DEC03,Trenton-Mercer Airport,max,2026-12-03,54° to 55°,YES,0.13,0.3193,0.1793,,
+2026-12-03T10:22+00:00,KXHIGHTMIN-26DEC03-B50.5,KXHIGHTMIN-26DEC03,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-12-03,50° to 51°,YES,0.06,0.2488,0.1788,,
