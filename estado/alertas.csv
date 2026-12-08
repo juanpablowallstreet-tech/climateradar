@@ -2918,3 +2918,7 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-08T00:49+00:00,KXLOWTAUS-26DEC08-T39,KXLOWTAUS-26DEC08,Austin-Bergstrom International Airport,min,2026-12-08,40° or above,YES,0.07,0.2541,0.1741,,
 2026-12-08T00:49+00:00,KXLOWTOKC-26DEC08-B25.5,KXLOWTOKC-26DEC08,"Oklahoma City, Will Rogers World Airport",min,2026-12-08,25° to 26°,NO,0.66,0.1474,0.1726,,
 2026-12-08T00:49+00:00,KXHIGHTNOLA-26DEC08-B58.5,KXHIGHTNOLA-26DEC08,"New Orleans, New Orleans International Airport",max,2026-12-08,58° to 59°,NO,0.51,0.2974,0.1726,,
+2026-12-08T11:22+00:00,KXHIGHDEN-26DEC08-B40.5,KXHIGHDEN-26DEC08,"Denver, Denver International Airport",max,2026-12-08,40° to 41°,NO,0.61,0.1505,0.2195,,
+2026-12-08T11:22+00:00,KXHIGHTMIN-26DEC08-B43.5,KXHIGHTMIN-26DEC08,"Minneapolis, Minneapolis-St. Paul International Airport",max,2026-12-08,43° to 44°,YES,0.14,0.3450,0.1950,,
+2026-12-08T11:22+00:00,KXHIGHTDAL-26DEC08-B55.5,KXHIGHTDAL-26DEC08,Dallas/Fort Worth International Airport,max,2026-12-08,55° to 56°,YES,0.13,0.3272,0.1872,,
+2026-12-08T11:22+00:00,KXHIGHPHIL-26DEC08-B51.5,KXHIGHPHIL-26DEC08,"Philadelphia, Philadelphia International Airport",max,2026-12-08,51° to 52°,NO,0.60,0.1940,0.1860,,
