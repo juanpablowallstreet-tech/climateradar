@@ -3155,3 +3155,8 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-18T01:49+00:00,KXLOWTMIN-26DEC17-B23.5,KXLOWTMIN-26DEC17,"Minneapolis, Minneapolis-St. Paul International Airport",min,2026-12-17,23° to 24°,NO,0.69,0.0880,0.2020,,
 2026-12-18T01:49+00:00,KXLOWTOKC-26DEC18-B32.5,KXLOWTOKC-26DEC18,"Oklahoma City, Will Rogers World Airport",min,2026-12-18,32° to 33°,YES,0.10,0.3020,0.1920,,
 2026-12-18T01:49+00:00,KXLOWTMIN-26DEC18-T14,KXLOWTMIN-26DEC18,"Minneapolis, Minneapolis-St. Paul International Airport",min,2026-12-18,15° or above,NO,0.49,0.3098,0.1802,,
+2026-12-18T07:22+00:00,KXLOWTSEA-26DEC18-B43.5,KXLOWTSEA-26DEC18,"Seattle, Seattle-Tacoma International Airport",min,2026-12-18,43° to 44°,NO,0.48,0.2802,0.2198,,
+2026-12-18T07:22+00:00,KXLOWTDAL-26DEC18-B35.5,KXLOWTDAL-26DEC18,Dallas/Fort Worth International Airport,min,2026-12-18,35° to 36°,NO,0.54,0.2233,0.2167,,
+2026-12-18T07:22+00:00,KXHIGHAUS-26DEC18-B68.5,KXHIGHAUS-26DEC18,Austin-Bergstrom International Airport,max,2026-12-18,68° to 69°,NO,0.65,0.1348,0.1952,,
+2026-12-18T07:22+00:00,KXHIGHMIA-26DEC18-T75,KXHIGHMIA-26DEC18,"Miami, Miami International Airport",max,2026-12-18,74° or below,YES,0.12,0.3226,0.1926,,
+2026-12-18T07:22+00:00,KXLOWTSAN-26DEC18-B46.5,KXLOWTSAN-26DEC18,San Diego International Airport,min,2026-12-18,46° to 47°,NO,0.74,0.0567,0.1833,,
