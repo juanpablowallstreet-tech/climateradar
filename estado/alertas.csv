@@ -3438,3 +3438,6 @@ fecha_alerta,ticker,evento,ciudad,tipo,fecha_evento,rango,lado,precio,modelo,edg
 2026-12-24T01:54+00:00,KXLOWTATL-26DEC24-B33.5,KXLOWTATL-26DEC24,"Atlanta, Hartsfield - Jackson Atlanta International Airport",min,2026-12-24,33° to 34°,NO,0.59,0.2143,0.1757,,
 2026-12-24T01:54+00:00,KXHIGHTSEA-26DEC24-B46.5,KXHIGHTSEA-26DEC24,"Seattle, Seattle-Tacoma International Airport",max,2026-12-24,46° to 47°,NO,0.47,0.3362,0.1738,,
 2026-12-24T01:54+00:00,KXLOWTHOU-26DEC23-B43.5,KXLOWTHOU-26DEC23,"Houston, Houston Hobby Airport",min,2026-12-23,43° to 44°,NO,0.58,0.2283,0.1717,,
+2026-12-24T08:10+00:00,KXLOWTAUS-26DEC24-T30,KXLOWTAUS-26DEC24,Austin-Bergstrom International Airport,min,2026-12-24,31° or above,YES,0.19,0.4306,0.2206,,
+2026-12-24T08:10+00:00,KXLOWTSAN-26DEC24-T41,KXLOWTSAN-26DEC24,San Diego International Airport,min,2026-12-24,42° or above,YES,0.11,0.3300,0.2100,,
+2026-12-24T08:10+00:00,KXLOWTCHI-26DEC24-B20.5,KXLOWTCHI-26DEC24,"Chicago, Chicago Midway Airport",min,2026-12-24,20° to 21°,NO,0.56,0.2248,0.1952,,
